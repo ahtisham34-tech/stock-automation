@@ -19,7 +19,7 @@ A Python automation project that fetches daily stock market data, cleans it, and
 
 ## Project Structure
 
-stock-automation/
+```stock-automation/
 
 ├── venv/                  # virtual environment (excluded via .gitignore)
 
@@ -32,7 +32,7 @@ stock-automation/
 ├── run_tracker.bat         # batch file used by Task Scheduler
 
 └── README.md
-
+```
 ## Setup Instructions
 
 **1. Clone the repo and navigate into it**
